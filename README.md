@@ -9,8 +9,8 @@ Scrape WIPO with a JSON API. This repo has working Python examples for DataGuru'
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [WIPO Law Details](#wipo-law-details) | Extract full IP legislation, treaty, or judicial decision metadata and PDF links from WIPO Lex. | $0.0015 | [https://dataguru.cc/apis/wipo-law-details/](https://dataguru.cc/apis/wipo-law-details/) |
-| [WIPO Trademark & IP Law Search](#wipo-trademark-ip-law-search) | Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation, treaties, and judgments by keyword or registration number. | $0.004 | [https://dataguru.cc/apis/wipo-search/](https://dataguru.cc/apis/wipo-search/) |
-| [WIPO Trademark Details](#wipo-trademark-details) | Extract international trademark registration details, designated countries, classes, and real-time transaction history from WIPO Madrid Monitor. | $0.004 | [https://dataguru.cc/apis/wipo-trademark-details/](https://dataguru.cc/apis/wipo-trademark-details/) |
+| [WIPO Trademark & IP Law Search](#wipo-trademark-ip-law-search) | Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation, treaties, and judgments by keyword or registration number. | $0.0018 | [https://dataguru.cc/apis/wipo-search/](https://dataguru.cc/apis/wipo-search/) |
+| [WIPO Trademark Details](#wipo-trademark-details) | Extract international trademark registration details, designated countries, classes, and real-time transaction history from WIPO Madrid Monitor. | $0.0018 | [https://dataguru.cc/apis/wipo-trademark-details/](https://dataguru.cc/apis/wipo-trademark-details/) |
 
 ## Quick start
 
@@ -110,7 +110,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation, treaties, and judgments by keyword or registration number.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/search`
-- Price: $0.004 per request ($4.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wipo-search/
 - Documentation: https://dataguru.cc/documentation/wipo-search/
@@ -403,7 +403,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract international trademark registration details, designated countries, classes, and real-time transaction history from WIPO Madrid Monitor.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/trademark-details`
-- Price: $0.004 per successful request ($4.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wipo-trademark-details/
 - Documentation: https://dataguru.cc/documentation/wipo-trademark-details/

@@ -2,8 +2,8 @@
 
 Runs DataGuru's WIPO APIs and prints the JSON they return:
   - WIPO Law Details: $0.0015 per successful request ($1.50 per 1,000)
-  - WIPO Trademark & IP Law Search: $0.004 per request ($4.00 per 1,000)
-  - WIPO Trademark Details: $0.004 per successful request ($4.00 per 1,000)
+  - WIPO Trademark & IP Law Search: $0.0018 per successful request ($1.80 per 1,000)
+  - WIPO Trademark Details: $0.0018 per successful request ($1.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt
