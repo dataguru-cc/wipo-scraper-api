@@ -46,7 +46,7 @@ Extract full IP legislation, treaty, or judicial decision metadata and PDF links
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/law-details`
 - Price: $0.0015 per successful request ($1.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wipo-law-details/
 - Documentation: https://dataguru.cc/documentation/wipo-law-details/
 
@@ -111,7 +111,7 @@ Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation,
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/search`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wipo-search/
 - Documentation: https://dataguru.cc/documentation/wipo-search/
 
@@ -404,7 +404,7 @@ Extract international trademark registration details, designated countries, clas
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/trademark-details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wipo-trademark-details/
 - Documentation: https://dataguru.cc/documentation/wipo-trademark-details/
 
